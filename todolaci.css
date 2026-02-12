@@ -1,15 +1,27 @@
 body{
     display: flex;
-    border: 5px;
+    gap: 1rem;
+    align-items: flex-start;
+    justify-content: center;
     background-color: aliceblue;
-}
-.szoveg{
-    background-color: red;
-    justify-content: flex-start;
-    
+    margin: 0;
+    background-image: url(https://t3.ftcdn.net/jpg/06/22/47/80/360_F_622478027_EdX1Pb0KGjSUowbOpw1n9nsb2ijMcx6G.jpg); background-size: cover;
 }
 
-
+.szoveg {
+    padding: 1rem;
+    width: 300px; 
+    justify-content: center; display: flex; flex-direction: column; gap: 1rem; }
 .add{
-    justify-content: flex-end;
+    width: auto;
+    padding: 1rem;
+justify-content: center; display: flex; flex-direction: column; gap: 1rem; align-items: center;
 }
+
+.szoveg{
+    background-color: rgb(80, 72, 194);
+}
+.add{
+    background-color: lightgreen;
+}
+
