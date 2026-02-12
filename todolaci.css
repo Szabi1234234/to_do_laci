@@ -1,0 +1,15 @@
+body{
+    display: flex;
+    border: 5px;
+    background-color: aliceblue;
+}
+.szoveg{
+    background-color: red;
+    justify-content: flex-start;
+    
+}
+
+
+.add{
+    justify-content: flex-end;
+}
